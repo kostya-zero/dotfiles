@@ -1,15 +1,8 @@
--- Encoding
-vim.opt.encoding = "utf-8"
-vim.opt.fileencoding = "utf-8"
-
 -- Enable title
 vim.opt.title = true
 
--- Enable 256 colors support
-vim.opt.termguicolors = true
-
 -- Shell
-if vim.loop.os_uname().sysname == "Windows_NT" then
+if vim.uv.os_uname().sysname == "Windows_NT" then
     vim.opt.shell = "pwsh"
 else
     vim.opt.shell = "fish"
@@ -18,10 +11,7 @@ end
 -- Tabs
 vim.opt.shiftwidth = 4
 vim.opt.tabstop = 4
-vim.opt.smarttab = true
 vim.opt.breakindent = true
-vim.opt.autoindent = true
-vim.opt.smartindent = true
 
 -- Disable providers for plugins
 vim.g.loaded_python3_provider = 0
@@ -32,9 +22,6 @@ vim.g.loaded_perl_provider = 0
 
 -- No wrap lines
 vim.opt.wrap = false
-
--- Highlight Search
-vim.opt.hlsearch = true
 
 -- Swap and backup
 vim.opt.swapfile = false

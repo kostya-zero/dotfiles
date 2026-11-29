@@ -1,25 +1,5 @@
 return {
     {
-        "vyfor/cord.nvim",
-        event = "VeryLazy",
-        build = ":Cord update",
-        enabled = false,
-        ---@module "cord"
-        ---@type CordConfig
-        opts = {
-            display = {
-                theme = "atom",
-                flavor = "accent",
-            },
-            idle = {
-                enabled = false,
-            },
-            editor = {
-                client = "lazyvim",
-            },
-        },
-    },
-    {
         "stevearc/oil.nvim",
         lazy = false,
         keys = {
@@ -67,12 +47,6 @@ return {
                 auto_open_on_cursor = true,
             },
         },
-    },
-    {
-        "Bekaboo/dropbar.nvim",
-        enabled = false,
-        event = "LazyFile",
-        opts = {},
     },
     {
         "folke/snacks.nvim",
