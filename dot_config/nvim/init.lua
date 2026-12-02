@@ -1,5 +1,4 @@
-vim.loader.enable(true)
+vim.loader.enable()
+vim.lsp.document_color.enable(false)
 
-require("zero.config.options")
-require("zero.config.keymaps")
-require("zero.plugins")
+require("config.lazy")
