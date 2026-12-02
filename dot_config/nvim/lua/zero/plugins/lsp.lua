@@ -56,6 +56,7 @@ require("mason-tool-installer").setup({
 		"json-lsp",
 		"html-lsp",
 		"css-lsp",
+		"tree-sitter-cli",
 		"tailwindcss-language-server",
 	},
 })
