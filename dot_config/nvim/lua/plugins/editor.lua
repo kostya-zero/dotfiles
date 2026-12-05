@@ -1,38 +1,19 @@
 return {
     {
-        "stevearc/oil.nvim",
-        lazy = false,
-        keys = {
-            { "<leader>e", "<cmd>Oil --float --preview<cr>", desc = "Open Oil" },
-            { "-", "<cmd>Oil --float --preview<cr>", desc = "Open Oil" },
-        },
-        ---@module "oil"
-        ---@class oil.Config
+        "lewis6991/gitsigns.nvim",
+        event = function()
+            return { "VeryLazy" }
+        end,
+    },
+    {
+        "nvim-neo-tree/neo-tree.nvim",
+        ---@module "neo-tree"
+        ---@type neotree.Config.Base
         opts = {
-            columns = {
-                "icon",
-                { "permissions", highlight = "Type" },
-                { "size", highlight = "String" },
-                { "mtime", highlight = "Keyword" },
-            },
-            keymaps = {
-                ["q"] = { "actions.close", mode = "n" },
-                ["h"] = { "actions.parent", mode = "n" },
-                ["l"] = { "actions.select", mode = "n" },
-            },
-            delete_to_trash = true,
-            skip_confirm_for_simple_edits = true,
-            preview_win = {
-                preview_method = "fast_scratch",
-                update_on_cursor_moved = true,
-            },
-            view_options = {
-                show_hidden = true,
-            },
-            float = {
-                padding = 7,
-                border = "rounded",
-                preview_split = "right",
+            close_if_last_window = true,
+            hijeck_netrw_behavior = "open_default",
+            window = {
+                width = 30,
             },
         },
     },

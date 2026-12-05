@@ -1,5 +1,12 @@
 return {
     {
+        "windwp/nvim-ts-autotag",
+        event = function()
+            return {}
+        end,
+        ft = { "typescriptreact", "javascriptreact", "html", "xml" },
+    },
+    {
         "friendly-snippets",
         enabled = false,
     },
